@@ -1,7 +1,10 @@
 ### Inicio
 * [Inception](Inception)
 
-### Sprints
-* [Sprint 1](Sprint-1)
-* [Sprint 2](Sprint-2)
-* [Sprint 3](Sprint-3)
+### Sprint 1
+* [Evidencia de reunión](Evidencia-de-reunión)
+* [UX/UI](UX/UI)
+
+### Sprint 2
+* [Evidencia de reunión](Evidencia-de-reunión)
+* [UX/UI](UX/UI)
