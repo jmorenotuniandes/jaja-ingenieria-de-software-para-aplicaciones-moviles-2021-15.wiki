@@ -1,10 +1,29 @@
 ## Backlog
 
-Contrato del Equipo:
+**Contrato del Equipo:**
 
 https://docs.google.com/document/d/1TKH-4yu6-yA5LFGAmP4qIq4UKeqLnlDReda1u7YbLw4/edit?usp=sharing
 
 _Nota: Si tiene dificultades para acceder al documento, por favor contactarse con cualquiera de los miembros del equipo para verificar los accesos._
+
+
+.
+
+
+**Acuerdo de Horarios de reunión:**
+
+> Reunión de revisión de los entregables de la semana
+> Horario: Lunes 7pm
+> Vía: Slack + Google Meets
+
+> Reunión de revisión de avances de la semana
+> Horario: Jueves 7pm
+> Vía: Slack + Google Meets
+
+> Reunión de revisión de la entrega
+> Horario: Sábados 9am
+> Vía: Slack + Google Meets
+
 
 ***
 
