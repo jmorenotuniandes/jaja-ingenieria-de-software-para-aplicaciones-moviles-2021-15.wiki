@@ -1,6 +1,5 @@
-## Backlog
 
-**Contrato del Equipo:**
+## Contrato del Equipo:
 
 https://docs.google.com/document/d/1TKH-4yu6-yA5LFGAmP4qIq4UKeqLnlDReda1u7YbLw4/edit?usp=sharing
 
@@ -10,7 +9,7 @@ _Nota: Si tiene dificultades para acceder al documento, por favor contactarse co
 .
 
 
-**Acuerdo de Horarios de reunión:**
+## Acuerdo de Horarios de reunión:
 
 > Reunión de revisión de los entregables de la semana
 > Horario: Lunes 7pm
@@ -28,7 +27,7 @@ _Nota: Si tiene dificultades para acceder al documento, por favor contactarse co
 ***
 
 
-Tablero en Jira: 
+## Tablero en Jira: 
 
 https://cepacolombia.atlassian.net/jira/software/projects/VIN/boards/3/backlog 
 
@@ -36,7 +35,7 @@ _Nota: Si tiene dificultades para acceder al tablero, por favor contactarse con 
 
 ***
 
-Documento de Bitácoras:
+## Documento de Bitácoras:
 
 En este documento se recopilarán todas las bitácoras del curso. 
 
@@ -46,7 +45,7 @@ _Nota: Si tiene dificultades para acceder al documento, por favor contactarse co
 
 ***
 
-Prototipo Navegable:
+## Prototipo Navegable:
 
 [Versión Global](https://www.figma.com/file/poURQB4oclkzo2LhhJYlJm/Vinilos-Android?node-id=0%3A1)
 
@@ -56,7 +55,7 @@ _Nota: Si tiene dificultades para acceder al prototipo, por favor contactarse co
 
 ***
 
-DoD (Definition of Done):
+## DoD (Definition of Done):
 
 A continuación se describe el listado de actividades requeridas para poder marcar una historia de usuario como Terminada (Done)
 
