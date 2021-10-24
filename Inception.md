@@ -53,3 +53,23 @@ Prototipo Navegable:
 [Versión navegable](https://www.figma.com/proto/poURQB4oclkzo2LhhJYlJm/Vinilos---Android?node-id=1%3A3&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A3&show-proto-sidebar=1)
 
 _Nota: Si tiene dificultades para acceder al prototipo, por favor contactarse con cualquiera de los miembros del equipo para verificar los accesos._
+
+***
+
+DoD (Definition of Done):
+
+A continuación se describe el listado de actividades requeridas para poder marcar una historia de usuario como Terminada (Done)
+
+* Implementar la vista según el diseño entregado en Figma
+* Implementar la clase ViewModel para adaptar o conectar el diseño con los datos
+* Implementar el Modelo y la llamada al servicio para consultar y transformar los datos de acuerdo a la interfaz
+* Documentar los escenarios de prueba en el documento de estrategia de pruebas
+* Incluir los casos de Prueba en Espresso
+* Generar Reporte de Pruebas después de ejecutarlas
+* Corregir, mejorar, o ajustar la documentación de acuerdo a los ajustes que se hayan hecho en el sistema.
+* Una vez terminado el trabajo, se debe crear un PR que debe ser revisado por el equipo
+* Una vez esté aprobado el PR se debe hacer squash y mezclar contra la rama develop
+* Al finalizar el trabajo se deben cerrar las tareas en el tablero de Jira, así como cerrar la HU y documentar los tiempos reales
+
+Nota: Se aclara que esta definición de terminado no representa todas las tareas que se deben tener en cuenta para cerrar una HU, sino que describe las tareas generales para la mayoría de HU. Si es requerido, se pueden agregar más tareas a la HU para reflejar el trabajo real.
+
