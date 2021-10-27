@@ -32,4 +32,4 @@
 |------------------------|--------------|-----------------| -----------------|
 | Integrar los cambios en la rama “Main”. | Todos los integrantes. | Continuamente durante la etapa de desarrollo. | Repositorio remoto. |
 | Comentarios en los commits acorde a las funcionalidades desarrolladas. | Todos los integrantes | En cada commit. | En cada rama creada por el integrante. |
-| Crear rama con la siguiente nomenclatura _**feature/funcionalidad**_ | Todos los integrantes. | Cada semana al iniciar el desarrollo de cada funcionalidad.  | En cada rama creada por el integrante. |
+| Crear rama con la siguiente nomenclatura _**feature/historia_usuario_funcionalidad**_ | Todos los integrantes. | Cada semana al iniciar el desarrollo de cada funcionalidad.  | En cada rama creada por el integrante. |
