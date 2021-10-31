@@ -8,6 +8,9 @@
 * [Flujo de Trabajo](Flujo-de-trabajo)
 * [Pruebas](Pruebas)
 * [UX/UI](UX/UI)
+* [Retrospectiva Sprint 0](retro-inception)
+
+
 
 #### Sprint 2
 * [Evidencia de reunión](Evidencia-de-reunión)
