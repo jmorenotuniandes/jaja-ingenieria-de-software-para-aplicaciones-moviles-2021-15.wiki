@@ -6,6 +6,7 @@
 * [Diseño Arquitectura](Diseño-Arquitectura)
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [Flujo de Trabajo](Flujo-de-trabajo)
+* [Pruebas](Pruebas)
 * [UX/UI](UX/UI)
 
 #### Sprint 2
