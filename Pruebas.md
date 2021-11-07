@@ -2,5 +2,5 @@
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1Nm2mFQL9thpuv5UNaApsHRg99CknQLzS/edit?usp=sharing&ouid=104299906302824843335&rtpof=true&sd=true)
 
-[Resultado de pruebas](https://drive.google.com/file/d/1TSziv-rTH6MZhJlQ84M5ZaN4iUVR_zDW/view?usp=sharing)
+[Resultado de pruebas](https://user-images.githubusercontent.com/78980976/140665998-8825450c-859b-475a-8394-540dbb640446.png)
 
