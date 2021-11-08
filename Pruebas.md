@@ -2,7 +2,7 @@
 
 [Inventario de pruebas](https://docs.google.com/spreadsheets/d/1Nm2mFQL9thpuv5UNaApsHRg99CknQLzS/edit?usp=sharing&ouid=104299906302824843335&rtpof=true&sd=true)
 
-[Resultado de pruebas](https://drive.google.com/file/d/1qbrwyV-1F8R_Y7BpW6pE9mRnoM_p1qXP/view?usp=sharing)
+[Resultado de pruebas](https://drive.google.com/file/d/1ocFTj5VvXpw0bA4m7NWBwexhEoSXIOt7/view?usp=sharing)
 
 [Scrips de pruebas](Scrips-de-pruebas)
 
