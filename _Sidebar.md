@@ -15,6 +15,7 @@
 #### Sprint 2
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [UX/UI](UX/UI)
+* [Retrospectiva Sprint 1](retro-sprint-1)
 
 #### Sprint 3
 * [Evidencia de reunión](Evidencia-de-reunión)
