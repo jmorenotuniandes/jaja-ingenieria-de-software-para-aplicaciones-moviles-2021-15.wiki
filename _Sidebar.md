@@ -13,7 +13,10 @@
 
 
 #### Sprint 2
+* [Apk proyecto](Apk-proyecto)
+* [Diseño Arquitectura](Diseño-Arquitectura)
 * [Evidencia de reunión](Evidencia-de-reunión)
+* [Pruebas](Pruebas)
 * [UX/UI](UX/UI)
 * [Retrospectiva Sprint 1](retro-sprint-1)
 
