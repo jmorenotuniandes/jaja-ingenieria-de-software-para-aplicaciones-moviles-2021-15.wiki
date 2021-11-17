@@ -12,6 +12,8 @@ En términos generales la perceción del equipo es buena, se siente confianza en
 
 ## Documento de Análisis del Sprint 1
 
+En el siguiente documento se presenta el análisis del Sprint 1, en relación al trabajo realizado, la capacidad del equipo, el esfuerzo estimado vs ejecutado, y las recomendaciones para la siguiente itereación de desarrollo.
+
 [Documento de Análisis del Sprint 1](https://docs.google.com/presentation/d/1QRr_zQ4vYkAsXuyfE8ivz_aKQOG6T86sKLL3glAMkaQ/edit?usp=sharing)
 
 
