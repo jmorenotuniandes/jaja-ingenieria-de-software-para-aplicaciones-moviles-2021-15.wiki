@@ -1,0 +1,11 @@
+# Micro Optimizaciones
+
+En el siguiente documento se encuentran descritas las micro-optimizaciones que se aplicaron al código de la aplicación. Entre los refactors se encuentran actividades como:
+
+* Eliminar `imports` sin utilizar
+* Eliminar dependencias sin implementar
+* Aplicar refactos sugeridos por el Linter de Android Studio, como eliminar constructores redundantes en la clase NetworkServiceAdapter
+* Cambiar nombres de métodos y variables
+* Implementar co-rutinas para evitar errores ANR
+
+[Documento de Refactoring](https://docs.google.com/document/d/1ifzTne4ppGicmSp8I7u7lARrYOzWxO8--byrh_x3ATE/edit?usp=sharing)
