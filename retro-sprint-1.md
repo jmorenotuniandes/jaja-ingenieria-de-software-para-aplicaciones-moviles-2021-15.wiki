@@ -17,6 +17,9 @@ En el siguiente documento se presenta el análisis del Sprint 1, en relación al
 [Documento de Análisis del Sprint 1](https://docs.google.com/presentation/d/1QRr_zQ4vYkAsXuyfE8ivz_aKQOG6T86sKLL3glAMkaQ/edit?usp=sharing)
 
 
+***
+
+
 **Adjuntos:**
 
 [Vídeo de la Retrospectiva](https://drive.google.com/file/d/164FkXVmeLizzlhN0gtNxSQYs4p-sgKxR/view?usp=sharing)
