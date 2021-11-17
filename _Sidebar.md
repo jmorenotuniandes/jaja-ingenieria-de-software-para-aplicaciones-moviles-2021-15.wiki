@@ -17,6 +17,7 @@
 * [Diseño Arquitectura](Diseño-Arquitectura)
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [Pruebas Sprint 2](Pruebas-2)
+* [Micro optimizaciones](micro-2)
 * [UX/UI](UX/UI)
 * [Retrospectiva Sprint 1](retro-sprint-1)
 
