@@ -1,4 +1,4 @@
-[Estrategia de pruebas](https://docs.google.com/spreadsheets/d/1-KLIq86RBOvLPzcqfXUdn0ggIVaYnPl_/edit?usp=sharing&ouid=104299906302824843335&rtpof=true&sd=true)
+[Estrategia de pruebas](https://docs.google.com/document/d/1WT1SkPGDLQoYFgHkbp9hrXGkN3sUa_068o6sT_TQ3CU/edit?usp=sharing)
 
 [Inventario de pruebas Sprint 2](https://docs.google.com/spreadsheets/d/1Nm2mFQL9thpuv5UNaApsHRg99CknQLzS/edit#gid=2101469787)
 
