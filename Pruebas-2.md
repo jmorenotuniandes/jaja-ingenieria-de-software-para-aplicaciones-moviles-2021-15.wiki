@@ -2,7 +2,7 @@
 
 [Inventario de pruebas Sprint 2](https://docs.google.com/spreadsheets/d/1-KLIq86RBOvLPzcqfXUdn0ggIVaYnPl_/edit?usp=sharing&ouid=104299906302824843335&rtpof=true&sd=true)
 
-[Resultado de pruebas](https://drive.google.com/file/d/1ocFTj5VvXpw0bA4m7NWBwexhEoSXIOt7/view?usp=sharing)
+[Resultado de pruebas](https://drive.google.com/file/d/1m1WTD5hfvvC6wNg_Dq-FDJaHLvSpGs-g/view?usp=sharing)
 
 [Scripts de pruebas](Scrips-de-pruebas)
 
