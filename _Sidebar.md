@@ -24,3 +24,4 @@
 #### Sprint 3
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [UX/UI](UX/UI)
+* [Retrospectiva Sprint 2](retro-2)
