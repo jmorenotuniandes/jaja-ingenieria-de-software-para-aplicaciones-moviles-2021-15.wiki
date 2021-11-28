@@ -23,4 +23,6 @@ En el siguiente documento se presenta el análisis del Sprint 2, en relación al
 
 **Adjuntos:**
 
+_Fe de Errata: Debido a un error en el computador de Juan Sebastian, se perdió la grabación de la sesión, por lo cuál se adjunta un resumen de la sesión en el siguiente documento._
+
 [Bitácora de la Retrospectiva](https://docs.google.com/document/d/1RHS6MuT3bYmBdFE56Iptqi6R3v2Yeb_RLb7BXByBTZ4/edit#heading=h.g9r0gnz06n4p)
