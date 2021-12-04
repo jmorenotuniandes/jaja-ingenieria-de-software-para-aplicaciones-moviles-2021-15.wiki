@@ -22,6 +22,7 @@
 * [Retrospectiva Sprint 1](retro-sprint-1)
 
 #### Sprint 3
+* [Diseño Arquitectura v4](diseno-arqu-v4)
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [UX/UI](UX/UI)
 * [Retrospectiva Sprint 2](retro-2)
