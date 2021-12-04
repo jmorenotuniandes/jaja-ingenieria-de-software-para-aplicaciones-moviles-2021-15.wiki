@@ -25,5 +25,6 @@
 * [Diseño Arquitectura v4](diseno-arqu-v4)
 * [Evidencia de reunión](Evidencia-de-reunión)
 * [Pruebas Sprint 3](Pruebas-3)
+* [Micro optimizaciones](micro-3)
 * [UX/UI](UX/UI)
 * [Retrospectiva Sprint 2](retro-2)
