@@ -1,4 +1,4 @@
-AlbumAddButtomTest
+### AlbumAddButtomTest
 
 `package com.example.vinyl
 
@@ -110,7 +110,7 @@ class AlbumAddButtomTest {
 }
 `
 
-AlbumAddNavigateTest
+### AlbumAddNavigateTest
 
 `package com.example.vinyl
 
@@ -303,7 +303,7 @@ class AlbumAddNavigateTest {
 }
 `
 
-AlbumAddTrackButtomTest
+### AlbumAddTrackButtomTest
 
 `package com.example.vinyl
 
